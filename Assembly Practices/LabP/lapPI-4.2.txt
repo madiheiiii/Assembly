@@ -1,0 +1,31 @@
+Madiheh Mirtorabi	221276373
+
+1. Line 14-15, register x12
+ writes and reads x12
+
+2. Line 17-18
+adds and writes in x13 and then reads from x13
+
+3. Line 21-22
+adds and writes in x10 and then ands using x10
+
+4. Line 24 - 25
+writes into x3 and reads simultaneously
+
+5. Line 26
+branch hazard, x10 is fetched before we know if we should branch or not
+
+4. Line 29 - 30
+writing simultaneously in x23
+
+5. Line 33 - 34
+Writing and reading simultaneously for x24
+
+6. Line 39 - 40
+writing simultaneously in x23
+
+7. Line 43 - 44
+writing simultaneously in x24
+
+8. Line 49 - 50
+reading from x11 while writing in x11

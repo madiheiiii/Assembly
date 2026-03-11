@@ -1,0 +1,5 @@
+Single Cycle:					x1: 0x0000000c
+5-Stage w/o Forwarding or Hazard detection:	x1: 0x00000004
+5-Stage w/o Hazard Detection:			x1: 0x0000000c
+5-Stage:					x1: 0x0000000c
+6-Stage Dual-issue:				x1: 0x0000000c
